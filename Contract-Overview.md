@@ -1,10 +1,8 @@
-## Ibis Code Overview
-
 This document serves as a detailed overview of the design goals and decisions 
 made in implementing the Ibis contracts. For a higher-level explanation of the
 purpose of the Ibis platform, please refer to the white paper and blog.
 
-# Overview
+## Overview
 
 The Ibis contracts implement an ERC20 designed to facilitate the functionality
 specified in the white paper. In the expected case, these are limited to the
@@ -28,7 +26,7 @@ threats:
 The detailed implementaiton of these mitgation techniques are embedded in the
 module description sections comprising the remainder of this document.
 
-# Ibis
+## Ibis
 
 The Ibis contract contains the main business logic to run the system. It reads
 and writes critical user data from the standalone Core contract and inherits
@@ -61,7 +59,7 @@ or her private account key. As a result, we can guarantee in the strictess sense
 that every piece of money that ever enters the Ibis ecosystem will indeed make
 its way to a charity.
 
-# Core
+## Core
 
 The Core module defines a stand-alone smart contract to house the critical
 application data needed to run the platform. This includes available user
@@ -75,7 +73,7 @@ other than the main controller.
 The data housed in the Core contract is intended to be persistent for the full
 lifetime of the Ibis ecosystem.
 
-# Restricted
+## Restricted
 
 Logic for regulating authoritative ownership of the contracts is housed in the
 Restricted module. The Restricted module recognizes a dynamic, homogenous set of
@@ -105,7 +103,7 @@ The combination of these defense-in-depth mitigation measures ensures that we
 can recover from small degrees of corruption. Even in the event of total
 compromise, users will never have their tokens stolen or locked up forever.
 
-# Democratic
+## Democratic
 
 The measures implemented in the Restricted contract are sufficiently robust
 against external hacking. However, we would like to ensure that user do not have
@@ -133,7 +131,7 @@ system cannot be corrupted by a tyranny of the majority. The evolution of Ibis
 will trend toward the status quo and any changes can only be realized through a
 robust system of checks and balances.
 
-# Conclusion
+## Conclusion
 
 Security and trustworthess in the domain of charity is perhaps more important
 than any other. By carefully considering all attack vectors, we believe we have
