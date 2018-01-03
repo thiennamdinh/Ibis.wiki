@@ -2,7 +2,7 @@ This document serves as a detailed overview of the design goals and decisions
 made in implementing the Ibis contracts. For a higher-level explanation of the
 purpose of the Ibis platform, please refer to the white paper and blog.
 
-## Overview
+## Contract Overview
 
 The Ibis contracts implement an ERC20 designed to facilitate the functionality
 specified in the white paper. In the expected case, these are limited to the
